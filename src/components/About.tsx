@@ -4,8 +4,10 @@ import { motion, useReducedMotion, useScroll, useTransform, type MotionValue } f
 import { useRef } from "react";
 import { Reveal, SectionLabel } from "./motion";
 
+
 const STATEMENT =
-  "I build for the web, and increasingly for what comes next: chatbots, retrieval systems and automations powered by language models. I care about clean code, interfaces that feel considered, and ideas that turn into things people can actually use.";
+  "I'm Muhammad Saim, a Web Developer and AI Solutions Developer focused on building full-stack web applications, AI-powered chatbots, retrieval-augmented generation (RAG) systems, and workflow automations. I enjoy solving practical problems through clean code, thoughtful interfaces, and useful technology.";
+
 
 function Word({
   children,
@@ -33,10 +35,11 @@ export default function About() {
   const words = STATEMENT.split(" ");
 
   const facts = [
-    ["Focus", "Web applications & AI-powered solutions"],
-    ["Studying", "BS Computer Science at TUF"],
-    ["Graduating", "2029 (expected)"],
-  ];
+  ["Focus", "Web Development & AI Solutions"],
+  ["Specialization", "MERN Stack, AI Chatbots & RAG"],
+  ["Education", "BS Computer Science at TUF"],
+  ["Graduating", "2029 (expected)"],
+];
 
   return (
     <section id="about" className="relative scroll-mt-16 py-24 md:py-36">
