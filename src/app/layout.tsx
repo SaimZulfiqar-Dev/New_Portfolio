@@ -1,3 +1,4 @@
+
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/space-grotesk";
 import "@fontsource-variable/archivo";
@@ -5,17 +6,28 @@ import "@fontsource/jetbrains-mono/400.css";
 import "@fontsource/jetbrains-mono/500.css";
 import "./globals.css";
 
-const title = "Muhammad Saim — Software Developer | Web & AI Solutions";
+const title = "Muhammad Saim | Software Developer & AI Solutions Developer";
 const description =
-  "Portfolio of Muhammad Saim, a software developer building modern web applications and AI-powered solutions.";
+  "Muhammad Saim is a software developer specializing in modern web applications, MERN stack development, and AI-powered solutions.";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.muhammadsaim.me"),
   title,
   description,
+  alternates: {
+    canonical: "/",
+  },
   authors: [{ name: "Muhammad Saim" }],
+  creator: "Muhammad Saim",
+  publisher: "Muhammad Saim",
   keywords: [
     "Muhammad Saim",
+    "Muhammad Saim Developer",
+    "Muhammad Saim Portfolio",
     "Software Developer",
+    "Web Developer",
+    "AI Solutions Developer",
+    "MERN Stack Developer",
     "Web Development",
     "AI Development",
     "React",
@@ -25,6 +37,8 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
+    url: "https://www.muhammadsaim.me",
+    siteName: "Muhammad Saim Portfolio",
     type: "website",
   },
   twitter: {
